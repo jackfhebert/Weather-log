@@ -31,6 +31,8 @@ predicted versus what actually happened.
 - No user accounts, multi-user support, or arbitrary city search — the city
   list is fixed and small.
 - No mobile app, notifications, or alerting.
+- No configurability of the 10-day / 7–10-day-out window — these are fixed
+  defaults, not user-adjustable settings.
 - No design doc or implementation in this phase — this PRD defines *what*,
   not *how*.
 
@@ -120,4 +122,3 @@ and/or per lead-time bucket.
   captured (need to poll/store daily, since providers generally don't
   expose historical forecast archives).
 - Exact scoring formula per field and how to combine into a single score.
-- Whether the 10-day / 7–10-day-out defaults should be configurable.
