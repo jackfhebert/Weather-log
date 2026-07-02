@@ -57,10 +57,10 @@ forecast covers, capture:
 - Forecast date (the day the forecast was made)
 - Target date (the day being forecast)
 - Days-out (target date − forecast date; the "lead time")
-- Predicted high/low temperature
+- Predicted high/low temperature (Fahrenheit)
 - Predicted precipitation (probability and/or expected amount)
 - Predicted conditions summary (e.g., sunny, rain, snow)
-- Predicted snow accumulation (for ski cities)
+- Predicted snow accumulation (inches, for ski cities)
 
 Once the target date has passed, capture the actual observed values for the
 same fields (actual high/low, actual precipitation, actual conditions,
