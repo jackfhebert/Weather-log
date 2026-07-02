@@ -17,8 +17,8 @@ predicted versus what actually happened.
 
 - Track daily weather forecasts for a fixed, small list of cities.
 - For any given day, show the sequence of forecasts made for that day over
-  the preceding N days (N is likely 7 or 10), plus the actual observed
-  weather for that day once it has passed.
+  the preceding 7–10 days, plus the actual observed weather for that day
+  once it has passed.
 - Make forecast accuracy/variance visible at a glance, per city and per day.
 - Support both general "is this a nice day" questions (temperature,
   precipitation/rain vs. sun) and ski-specific questions (snow totals,
@@ -71,13 +71,13 @@ past day with enough data), show:
 
 - The actual weather for that day (once known).
 - A row/entry for each forecast that was made for that day, from the most
-  recent (day-of or day-before) back through N days out (7–10 days),
-  showing what was predicted at that lead time.
+  recent (day-of or day-before) back through 7–10 days out, showing what
+  was predicted at that lead time.
 - This makes it visually obvious whether forecasts for that day were stable
   or volatile as the day approached.
 
-Grouped by city, one section per city, showing the last several days'
-worth of these forecast histories (not just a single day).
+Grouped by city, one section per city, showing the past 10 days, each with
+its own 7–10 day forecast history (not just a single day).
 
 ## Accuracy scoring
 
@@ -107,8 +107,8 @@ and/or per lead-time bucket.
 
 - Simple static/plain HTML display — no visual design polish needed.
 - One section per city.
-- Within each section, show the past N days, and for each of those days,
-  the M forecasts (by lead time) that were made for it, plus the actual
+- Within each section, show the past 10 days, and for each of those days,
+  the 7–10 forecasts (by lead time) that were made for it, plus the actual
   outcome.
 - Accuracy score(s) shown alongside each day/forecast where available.
 - No interactivity requirements beyond basic navigation (e.g., picking
@@ -120,5 +120,4 @@ and/or per lead-time bucket.
   captured (need to poll/store daily, since providers generally don't
   expose historical forecast archives).
 - Exact scoring formula per field and how to combine into a single score.
-- Storage format/mechanism for accumulated forecast history.
-- How far back "past N days" defaults to, and whether it's configurable.
+- Whether the 10-day / 7–10-day-out defaults should be configurable.
