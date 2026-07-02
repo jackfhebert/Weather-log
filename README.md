@@ -22,3 +22,9 @@ actually deliver, or did the snow turn to rain?
 Early planning stage. See [PRD.md](PRD.md) for the product requirements
 and [DESIGN.md](DESIGN.md) for the architecture sketch. No implementation
 yet.
+
+## Development workflow
+
+`main` should always be solid. Work happens on a feature branch and only
+gets merged into `main` once it's in good shape — don't push
+work-in-progress directly to `main`.
