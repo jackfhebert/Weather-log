@@ -19,5 +19,6 @@ actually deliver, or did the snow turn to rain?
 
 ## Status
 
-Early planning stage. See [PRD.md](PRD.md) for the product requirements.
-No design doc or implementation yet.
+Early planning stage. See [PRD.md](PRD.md) for the product requirements
+and [DESIGN.md](DESIGN.md) for the architecture sketch. No implementation
+yet.
